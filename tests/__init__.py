@@ -1,0 +1,1 @@
+# MechForge test configuration
